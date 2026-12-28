@@ -15,6 +15,7 @@ Developers copy `SKILL.md`, `AGENTS.md`, `CLAUDE.md`, `.cursorrules`, and `mcp.j
 
 ## Features
 
+
 - **AI Agent & MCP Security Scanner (`--agent-only`):** scans `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `SKILL.md`, `.cursorrules`, `.cursor/rules/`, `.claude/commands/`, `.agents/skills/`, and `mcp.json` for:
   - Zero-width / bidirectional hidden Unicode characters
   - Suspicious imperative instructions inside HTML comments (`<!-- ... -->`)
